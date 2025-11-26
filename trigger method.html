@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="js/jquery-3.7.1.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('input').select(function(){
+                $("input").after("This is select text")
+            })
+
+            $('button').click(function(){
+                $('input').trigger('select')
+            })
+        })
+    </script>
+</head>
+<body>
+    <input type="text" value="Hello all">
+    <button>Click trigger method</button>
+</body>
+</html>

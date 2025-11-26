@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            border: 1px solid black;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h1>Events</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit aliquam, numquam ad repellat quod tempore reprehenderit harum minus ex dolore beatae distinctio, omnis labore quidem veritatis debitis odio nemo facere!</p>
+        <h3 id="txt"></h3>
+    </div>
+    <br><br>
+    <input placeholder="Enter value" id="input">
+    <br><br>
+    <button id="btn1">Click</button>
+    <button id="btn2">Double Click</button>
+    <button id="btn3">Right Click</button>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('#btn1').click(function(){
+                $('#box').css('backgroundColor','yellow')
+            })
+
+            $('#btn2').click(function(){
+                $('#box').css('fontSize','45px')
+            })
+
+            $('#btn3').contextmenu(function(){
+                $('#box').css('backgroundColor','orange')
+            })
+
+            $('#box').mouseenter(function(){
+                document.getElementById("txt").innerHTML="Hello how are you ?"
+            })
+
+            $('#box').mouseleave(function(){
+                document.getElementById("txt").innerHTML=""
+            })
+
+            $('#input').keypress(function(){
+                $('body').css('backgroundColor','grey')
+            })
+
+            $('#input').keyup(function(){
+                $('body').css('backgroundColor','white')
+            })
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    
+    Syntax :
+    $.get(url,[data],[callback]):
+    
+    url : request url from which you want to retrieve the data.
+    data : data to be sent to the server with the request as a query string
+    callback : function to be executed when request succeeds.
+    
+    -->
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+        $.get('/data.txt',function(data,textStatus,jqXHR){
+            alert('status:'+textStatus+' .data:'+data)
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            border: 1px solid black;
+            padding: 18px;
+            background-color: tan;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h2{
+            color: red;
+            font-size: 30px;
+            text-align: center;
+        }
+        p{
+            color: black;
+            text-align: justify;
+        }
+        #box2{
+            padding: 14px;
+            border: solid 5px black;
+        }
+        #box2:hover{
+            border: none;
+            background-color: rgb(24, 202, 242);
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2>Test Box</h2>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugiat a sapiente recusandae adipisci in minima tenetur asperiores accusamus illum, obcaecati, voluptatibus officiis ex nemo temporibus laborum quaerat eos molestiae aspernatur.</p>
+    </div>
+
+    <br><br>
+
+    <button id="hidebutton">Hide the Text Box</button>
+    <button id="showbutton">Show the Text Box </button>
+    <button id="togglebutton">Toggle</button>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <br><br>
+
+    <div id="box2">
+        <div>
+            <h2>Title</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores vitae nesciunt vel quisquam saepe provident incidunt deleniti alias dolor. Praesentium libero labore, laboriosam non quam ipsum suscipit laudantium quia iusto porro soluta delectus commodi modi culpa ipsa aperiam explicabo nostrum temporibus eius odit facere aliquid aut. Aliquid itaque consequatur magnam!</p>
+        </div>
+    </div>
+
+    <script>
+       $(document).ready(function(){
+            $('#hidebutton').click(function(){
+                $("#box").hide(3000)            
+            })
+
+            $('#showbutton').click(function(){
+                $("#box").show(3000)            
+            })
+
+            $('#togglebutton').click(function(){
+                $("#box").toggle(500)           
+            })
+
+       })
+    </script>
+    
+</body>
+</html>

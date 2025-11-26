@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Events</title>
+    <style>
+        #box{
+            border: 1px solid black;
+            padding: 20px;
+            margin: 10px;
+        }
+        .first{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2>class</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore, consequuntur. Facilis assumenda itaque non temporibus placeat, impedit et ad, quaerat praesentium voluptatibus</p>
+    </div>
+    <button id="addclassBtn">Add Class</button>
+    <button id="removeclassBtn">Remove Class</button>
+    <button id="toggleclassBtn">Toggle Class</button>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $("#addclassBtn").click(function(){
+                $('#box').addClass('first')
+            })
+
+            $("#removeclassBtn").click(function(){
+                $('#box').removeClass('first')
+            })
+
+            $("#toggleclassBtn").click(function(){
+                $('#box').toggleClass('first')
+            })
+        })
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            border: 1px solid black;
+            padding: 20px;
+            background-color: tan;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2>Test Box</h2>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugiat a sapiente recusandae adipisci in minima tenetur asperiores accusamus illum, obcaecati, voluptatibus officiis ex nemo temporibus laborum quaerat eos molestiae aspernatur.</p>
+    </div>
+    <br><br>
+    <button id="slideupbtn">Slide Up</button>
+    <button id="slidedownbtn">Slide Down</button>
+    <button id="slidetoggle">Toggle</button>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+       $(document).ready(function(){
+            $('#slideupbtn').click(function(){
+                $("#box").slideUp(2000)
+            })
+
+            $('#slidedownbtn').click(function(){
+                $("#box").slideDown(2000)
+            })
+
+            $('#slidetoggle').click(function(){
+                $("#box").slideToggle(2000)
+            })
+       })
+    </script>
+    
+</body>
+</html>

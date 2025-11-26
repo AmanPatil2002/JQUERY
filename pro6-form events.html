@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Events</title>
+</head>
+<body>
+    <!--
+    focus()
+    blur()
+    change()
+    select()
+    submit()
+    -->
+    <form id="myform">
+        <input type="text" placeholder="Enter a name" id="fullname"/>
+        <br><br>
+        <input type="text" placeholder="Enter a email" id="email"/>
+        <br><br>
+        <input type="text" placeholder="Enter a address" id="address"/>
+        <br><br>
+        <select id="select">
+            <option>Select city</option>
+            <option>Pune</option>
+            <option>Chennai</option>
+            <option>Mumbai</option>
+            <option>Nashik</option>
+        </select>
+        <br><br>
+        <input type="submit" value="submit"/>
+        <br><br>
+        <div id="demo" style="width: 100%; padding: 20px; border: 1px solid red;"></div>
+    </form>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('#fullname,#email,#address').focus(function(){
+                $(this).css('backgroundColor','red')
+            })
+
+            $('#fullname,#email,#address').blur(function(){
+                $(this).css('backgroundColor','lightgrey')
+            })
+
+            $('#fullname').select(function(){
+                let a=document.getElementById("fullname").value;
+                alert(`fullname is ${a}`)
+            })
+
+            $('#address').change(function(){
+                let x=document.getElementById("address").value;
+                document.getElementById("demo").innerHTML=x
+            })
+
+            $('#select').change(function(){
+                $('#select').css('backgroundColor','orange')
+            })
+
+            $('#myform').submit(function(){
+                let a=document.getElementById("fullname").value;
+                let b=document.getElementById("email").value;
+                alert(`my name is ${a} and mail id is ${b}`)
+                alert(`form submitted, thank you`)
+            })
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Events</title>
+    <style>
+        #box{
+            border: 1px solid black;
+            padding: 20px;
+            margin: 10px;
+        }
+        .first{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2>Test Box</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore, consequuntur. Facilis assumenda itaque non temporibus placeat, impedit et ad, quaerat praesentium voluptatibus</p>
+    </div>
+    <button id="appendbutton">Append</button>
+    <button id="prependbutton">Prepend</button>
+    <button id="afterbutton">After</button>
+    <button id="beforebutton">Before</button>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $("#appendbutton").click(function(){
+                $('#box').append("<h2>This is append button</h2>")
+            })
+
+            $("#prependbutton").click(function(){
+                $('#box').prepend("This is prepend content")
+            })
+
+            $("#afterbutton").click(function(){
+                $('#box').after("This is after button content")
+            })
+
+            $("#beforebutton").click(function(){
+                $('#box').before("This is before button content")
+            })
+        })
+    </script>
+    
+</body>
+</html>

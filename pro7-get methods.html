@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>get method</title>
+</head>
+<body>
+    <!--
+    text()
+    html()
+    attr()
+    val()
+    -->
+    <div id="box" class="text">
+        <h2>Test box</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore, consequuntur. Facilis assumenda itaque non temporibus placeat, impedit et ad, quaerat praesentium voluptatibus</p>
+    </div>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+        /*$(document).ready(function(){
+            var a=$('#box').attr('class')
+            console.log(a)
+        })*/
+
+        /*$(document).ready(function(){
+            var a=$('#box').html()
+            console.log(a)
+        })*/
+
+        /*$(document).ready(function(){
+            var b=$('#box').text("hello how are you ?")
+            console.log(b)
+        })*/
+
+        $(document).ready(function(){
+            var a=$('#box').val("h2")
+            var b=JSON.stringify(a)
+            document.write(b)
+            console.log(b)
+        })
+    </script>
+    
+</body>
+</html>

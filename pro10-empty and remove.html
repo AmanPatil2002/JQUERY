@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empty % remove</title>
+    <style>
+        #box{
+            border: 1px solid black;
+            padding: 20px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <h2>Test Box</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore, consequuntur. Facilis assumenda itaque non temporibus placeat, impedit et ad, quaerat praesentium voluptatibus</p>
+    </div><br><br>
+    <button id="emptybutton">Empty</button>
+    <button id="removebutton">Remove</button>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+       $(document).ready(function(){
+            $('#emptybutton').click(function(){
+                $('#box').empty()
+            })
+
+            $('#removebutton').click(function(){
+                $('#box').remove()
+            })
+       })
+    </script>
+    
+</body>
+</html>

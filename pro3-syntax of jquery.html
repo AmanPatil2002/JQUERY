@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div{
+            border: 1px solid black;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="div">
+        <h1>Jquery Syntax</h1>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Odit aliquam, numquam ad repellat quod tempore reprehenderit harum minus ex dolore beatae distinctio, omnis labore quidem veritatis debitis odio nemo facere!</p>
+    </div>
+
+    <script src="js/jquery-3.7.1.js"></script>
+
+    <script>
+        $(document).ready(function(){
+            $('.div').css('backgroundColor','red')
+            $('.div').css('color','white')
+        })
+    </script>
+</body>
+</html>
